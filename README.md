@@ -29,5 +29,5 @@ Python • LLM Security • RAG • LangChain • Prompt Injection • Threat Mo
 
 ## Connect
 
-- LinkedIn
-- Email
+- 💼 LinkedIn: https://www.linkedin.com/in/harshalb5772
+- 📧 Email: harshalb@umich.edu
