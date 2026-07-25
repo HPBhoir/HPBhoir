@@ -1,6 +1,6 @@
 # Hi, I'm Harshal Bhoir
 
-AI Security Engineer focused on securing LLMs, RAG systems, and AI agents.
+I'm a software engineer with a background in AI and cybersecurity, focused on building secure AI systems, evaluating LLM applications, and researching AI agent security.
 
 ## Current Focus
 
@@ -11,11 +11,13 @@ AI Security Engineer focused on securing LLMs, RAG systems, and AI agents.
 
 ## Featured Projects
 
-### AgentSecBench
+### 🚀 [AgentSecBench](https://github.com/HPBhoir/AgentSecBench)
+
 Open-source framework for evaluating the security of tool-using AI agents.
 
-### Secure RAG Red Team Lab
-Hands-on lab demonstrating prompt injection attacks and defensive techniques for Retrieval-Augmented Generation systems.
+### 🛡️ [Secure RAG Red Team Lab](https://github.com/HPBhoir/secure-rag-redteam-lab)
+
+Hands-on AI security project demonstrating attacks and defenses for Retrieval-Augmented Generation systems.
 
 ## Technical Skills
 
