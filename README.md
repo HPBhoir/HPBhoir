@@ -10,7 +10,6 @@ I'm a software engineer with a background in AI and cybersecurity, focused on bu
 - Application Security
 
 ## Featured Projects
-## Featured Projects
 
 - 🚀 **[AgentSecBench](https://github.com/HPBhoir/AgentSecBench)**  
   Open-source framework for evaluating the security of tool-using AI agents.
